@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HP Media Network: Happy Holidays + What's Ahead in 2027</title>
+<style>
+  @page { size: Letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --blue: #0096d6; --navy: #0b2545; --ink: #1d2733; --muted: #5b6b7c;
+    --line: #dbe4ee; --tint: #eef6fb; --red: #c8102e; --green: #1b7f5b;
+  }
+  body { font-family: "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #e9eef3; }
+  .page {
+    width: 8.5in; height: 11in; margin: 0 auto; background: #fff;
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  header, .ribbon, footer, .fine { flex-shrink: 0; }
+  /* Header */
+  header {
+    background: linear-gradient(135deg, var(--navy) 0%, #13406e 60%, var(--blue) 100%);
+    color: #fff; padding: 0.3in 0.55in 0.24in; position: relative; overflow: hidden;
+  }
+  header::after { /* snowflakes */
+    content: "\2744  \2745  \2746  \2744  \2745"; position: absolute; right: 0.4in; top: 0.22in;
+    font-size: 22px; letter-spacing: 10px; opacity: 0.22;
+  }
+  .brand { font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; opacity: 0.85; font-weight: 700; }
+  h1 { font-size: 30px; line-height: 1.08; margin: 10px 0 8px; font-weight: 800; }
+  h1 span { color: #8fd6f5; }
+  .lede { font-size: 13.5px; line-height: 1.5; max-width: 6.4in; opacity: 0.95; }
+  .ribbon { height: 6px; background: repeating-linear-gradient(90deg, var(--red) 0 22px, #fff 22px 30px, var(--green) 30px 52px, #fff 52px 60px); }
+
+  main { padding: 0.2in 0.55in 0.14in; flex: 1; display: flex; flex-direction: column; gap: 0.13in; }
+  h2 { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--blue); font-weight: 800; margin-bottom: 8px; }
+
+  /* Spotlight */
+  .spotlight { display: grid; grid-template-columns: 1.45fr 1fr; gap: 0.25in; align-items: start; }
+  .spotlight p { font-size: 12px; line-height: 1.5; margin-bottom: 8px; }
+  .caps { list-style: none; font-size: 11.5px; line-height: 1.4; }
+  .caps li { padding-left: 16px; position: relative; margin-bottom: 2px; }
+  .caps li::before { content: ""; position: absolute; left: 0; top: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
+  .stat-card { background: var(--tint); border-radius: 10px; padding: 14px 16px; }
+  .ctr { display: flex; align-items: flex-end; gap: 14px; height: 84px; margin: 24px 0 6px; }
+  .bar { width: 64px; border-radius: 6px 6px 0 0; position: relative; }
+  .bar b { position: absolute; top: -20px; left: 0; right: 0; text-align: center; font-size: 15px; }
+  .bar.s { height: 78px; background: var(--blue); }
+  .bar.d { height: 14px; background: #a9b6c4; }
+  .labels { display: flex; gap: 14px; font-size: 10.5px; color: var(--muted); }
+  .labels span { width: 64px; text-align: center; }
+  .stat-card .big { font-size: 13px; font-weight: 700; color: var(--navy); }
+  .stat-card .note { font-size: 10.5px; color: var(--muted); margin-top: 4px; line-height: 1.4; }
+
+  /* Content on HP */
+  .content-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.16in; }
+  .tile { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .tile h3 { font-size: 14px; color: var(--navy); margin-bottom: 4px; }
+  .tile .k { font-size: 20px; font-weight: 800; color: var(--blue); }
+  .tile p { font-size: 11.2px; line-height: 1.42; color: var(--ink); margin-top: 3px; }
+
+  /* Proof */
+  .proof { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.1in; }
+  .p { background: var(--navy); color: #fff; border-radius: 10px; padding: 11px 11px; }
+  .p .n { font-size: 20px; font-weight: 800; color: #8fd6f5; }
+  .p .t { font-size: 10.3px; line-height: 1.35; margin-top: 3px; }
+  .p .c { font-size: 9.5px; letter-spacing: 1px; text-transform: uppercase; opacity: 0.7; margin-top: 5px; font-weight: 700; }
+
+  /* New year */
+  .ny { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.1in; }
+  .m { border-top: 4px solid var(--red); background: #fff7f8; border-radius: 0 0 8px 8px; padding: 9px 10px; }
+  .m:nth-child(even) { border-top-color: var(--green); background: #f3faf7; }
+  .m .w { font-size: 9.5px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+  .m h4 { font-size: 12.5px; color: var(--navy); margin: 3px 0 4px; }
+  .m p { font-size: 10.4px; line-height: 1.38; }
+
+  footer {
+    margin-top: auto; background: var(--tint); padding: 0.14in 0.55in 0.06in;
+    display: flex; justify-content: space-between; align-items: center; gap: 0.3in;
+  }
+  footer .cta { font-size: 15px; font-weight: 800; color: var(--navy); }
+  footer .cta small { display: block; font-size: 11.5px; font-weight: 400; color: var(--ink); margin-top: 3px; }
+  footer .contact { font-size: 11px; color: var(--muted); text-align: right; line-height: 1.5; }
+  footer .contact b { color: var(--navy); }
+  .fine { font-size: 8.5px; color: var(--muted); padding: 6px 0.55in 10px; background: var(--tint); }
+
+  @media screen { body { padding: 24px 0; } .page { box-shadow: 0 6px 30px rgba(11,37,69,.18); } }
+  @media print { body { background: #fff; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="brand">HP Media Network</div>
+    <h1>Happy holidays from all of us.<br><span>Here's what's coming in 2027.</span></h1>
+    <p class="lede">Thank you for a great 2026. Here's a quick look at Spotlight, the content running on HP PCs, and the Q1 moments where our audiences can work hardest for you.</p>
+  </header>
+  <div class="ribbon"></div>
+
+  <main>
+    <!-- Spotlight -->
+    <section class="spotlight">
+      <div>
+        <h2>Spotlight: native and on-device</h2>
+        <p>Spotlight puts your brand on the screens of 26M+ opted-in HP PC households, natively in the HP experience while people are actively using their PC.</p>
+        <ul class="caps">
+          <li><b>Observed, not modeled:</b> built from first-party HP device and app signals.</li>
+          <li><b>Not affected by ad blockers:</b> it runs on the device, not in the browser.</li>
+          <li><b>Precise targeting:</b> app, retail shopper, gamer, SMB, mover, travel and affluent segments, plus geo.</li>
+          <li><b>Audience Extension:</b> take the same segments to CTV, mobile and web in your DSP.</li>
+        </ul>
+      </div>
+      <div class="stat-card">
+        <div class="big">Spotlight CTR vs. standard display</div>
+        <div class="ctr">
+          <div class="bar s"><b>~1.8%</b></div>
+          <div class="bar d"><b>0.3%</b></div>
+        </div>
+        <div class="labels"><span>Spotlight</span><span>Display</span></div>
+        <div class="note">About <b>6x</b> the click-through of standard display, and an average <b>+11% conversion lift</b> when it's paired with Audience Extension.</div>
+      </div>
+    </section>
+
+    <!-- Content on HP -->
+    <section>
+      <h2>Content running on HP</h2>
+      <div class="content-grid">
+        <div class="tile">
+          <h3>HP TV+</h3>
+          <div class="k">43%</div>
+          <p>of consumers stream TV on their PC. A natural fit for tune-in, launches and streaming sign-ups.</p>
+        </div>
+        <div class="tile">
+          <h3>HP Omni+</h3>
+          <div class="k">255+</div>
+          <p>logins per consumer. Reach people at account and sign-up moments.</p>
+        </div>
+        <div class="tile">
+          <h3>OMEN / Victus gaming</h3>
+          <div class="k">800K–1M</div>
+          <p>confirmed U.S. PC gamers, targetable by genre, store (Steam, Epic, Battle.net, Xbox) and recency.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof -->
+    <section>
+      <h2>2026 results on HPMN</h2>
+      <div class="proof">
+        <div class="p"><div class="n">+63.8%</div><div class="t">over acquisition goal, at a 3.96% CTR</div><div class="c">Capital One</div></div>
+        <div class="p"><div class="n">+30%</div><div class="t">consideration, +22% awareness, +9% purchase propensity</div><div class="c">Microsoft Copilot</div></div>
+        <div class="p"><div class="n">+50%</div><div class="t">engagement, +3% CVR, 400K+ unique HP users at peak booking</div><div class="c">Priceline</div></div>
+        <div class="p"><div class="n">1.5M</div><div class="t">uniques in 48 hours, at 1.42% CTR (about 5x goal)</div><div class="c">Global sporting event</div></div>
+        <div class="p"><div class="n">+11%</div><div class="t">average conversion lift with Audience Extension</div><div class="c">Client average</div></div>
+      </div>
+    </section>
+
+    <!-- New year -->
+    <section>
+      <h2>Exciting moments ahead in the new year</h2>
+      <div class="ny">
+        <div class="m"><div class="w">January</div><h4>New Year habits</h4><p>Health &amp; Fitness app users for wellness, Dry January and gym join season.</p></div>
+        <div class="m"><div class="w">Jan – Apr</div><h4>Tax season</h4><p>Finance &amp; Tax Prep app users and 1.1M–1.4M SMB decision makers, on the PC where they file.</p></div>
+        <div class="m"><div class="w">Q1</div><h4>Fresh starts</h4><p>"PC activated in last 3 months" movers and new households setting up services and routines.</p></div>
+        <div class="m"><div class="w">Feb – Mar</div><h4>Tentpole tune-in</h4><p>HP TV+ and Media &amp; Entertainment app users for big-game, awards and premiere moments.</p></div>
+        <div class="m"><div class="w">Spring</div><h4>Travel planning</h4><p>Travel Enthusiasts (15+ public Wi-Fi networks) and Affluent Power Users at booking time.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="cta">Let's make 2027 your best year on HP.
+      <small>Reply to book 20 minutes and we'll map a Q1 Spotlight plan to your goals.</small>
+    </div>
+    <div class="contact"><b>[Your Name]</b><br>[Title], HP Media Network<br>[email] · [phone]</div>
+  </footer>
+  <div class="fine">Spotlight CTR is an approximate campaign average compared with standard display benchmarks. Case study results are from individual campaigns and are not a guarantee of future performance.</div>
+</div>
+</body>
+</html>
